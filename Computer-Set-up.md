@@ -27,7 +27,7 @@ How to deal with SSH keys?
 
 - In your bash_profile/zshrc, declare environment variables for CUDA/cuDNN/python.
 
-- Users will be expected to install their own python/etc.  Recommendation:
+- Users will be expected to install their own python/tensorflow/pytorch/etc.  Recommendation:
 Install the anaconda python 3.x distribution 
 https://www.continuum.io/downloads#linux
 
