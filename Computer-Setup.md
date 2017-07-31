@@ -28,6 +28,7 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
     sudo apt-get install libcupti-dev
     ```
 #### Install All Dependencies for Running Training Code
+- Install docker from https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce (use the amd64 version)
 - Install nvidia-enabled docker:
     ```
     wget https://github.com/NVIDIA/nvidia-docker/releases/download/v1.0.1/nvidia-docker_1.0.1-1_amd64.deb 
