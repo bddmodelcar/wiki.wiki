@@ -3,12 +3,25 @@ The purpose of this document is to establish a standard set of procedures for se
 **FOR ADMINS ONLY**
 
 ## Setup
-- Install most up to date version of Ubuntu 16.04 for amd64:
+#### Install most up to date version of Ubuntu 16.04 for amd64:
     
     http://releases.ubuntu.com/16.04/ubuntu-16.04.2-desktop-amd64.iso
 
-- CUDA Toolkit 8.0  [LD_LIBRARY_PATH=???] [FIXME: how to?]
-- cuDNN 5.1  [CUDA_NOME=???]  [FIXME: how to?]
+#### Install CUDA 8.0
+    ```
+    wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64-deb
+    sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb
+    sudo apt-get update
+    sudo apt-get install cuda
+    ```
+#### Install cuDNN 5.1
+- Download CUDNN from https://developer.nvidia.com/rdp/cudnn-download#a-collapseTwo (Make an Account)
+```
+tar -xzvf cudnn-8.0-linux-x64-v5.1.tgz
+sudo cp cuda/include/cudnn.h /usr/local/cuda/include
+sudo cp cuda/lib64/libcudnn* /usr/local/cuda/lib64
+sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
+```
 #### Assorted utilities: 
 - Install Cuda Profiling Tools
     ```
@@ -24,10 +37,6 @@ The purpose of this document is to establish a standard set of procedures for se
     ```
     sudo docker pull tpankaj/bdd-pytorch  # will take awhile
     ```
-#### Other
-
-- Update Ubuntu
-
 #### Setup SSH Server
 - Install OpenSSH Server and Curl
     ```
