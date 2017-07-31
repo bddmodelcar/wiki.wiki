@@ -45,7 +45,9 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
     ```
 - Get secure sshd_config from @sauhaardac 's GitHub Gists
     ```
-    sudo curl https://gist.githubusercontent.com/sauhaardac/017f6b26b3826299109f8be42aa1602e/raw/7b895873720af196535a4f56720aefdd5b7f25e1/sshd_config > /etc/ssh/sshd_config
+    wget https://gist.githubusercontent.com/sauhaardac/017f6b26b3826299109f8be42aa1602e/raw/7b895873720af196535a4f56720aefdd5b7f25e1/sshd_config
+    sudo rm /etc/ssh/sshd_config
+    sudo mv sshd_config /etc/ssh/sshd_config
     ```
 - Start ssh server
     ```
