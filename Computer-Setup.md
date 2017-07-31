@@ -60,12 +60,12 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
 - Install UFW
     ```
     sudo apt-get install ufw
-    ufw disable
-    ufw default deny
-    ufw allow ssh # for ssh, open ports for other services as well
-    ufw allow http
-    ufw allow https
-    ufw enable
+    sudo ufw disable
+    sudo ufw default deny
+    sudo ufw allow 1022 # for ssh, open ports for other services as well
+    sudo ufw allow http
+    sudo ufw allow https
+    sudo ufw enable
     ```
 - Set Strict Password Policy following [this guide](https://help.ubuntu.com/16.04/serverguide/user-management.html)
 
