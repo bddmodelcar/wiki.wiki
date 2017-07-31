@@ -8,12 +8,12 @@ The purpose of this document is to establish a standard set of procedures for se
     http://releases.ubuntu.com/16.04/ubuntu-16.04.2-desktop-amd64.iso
 
 #### Install CUDA 8.0
-    ```
-    wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64-deb
-    sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb
-    sudo apt-get update
-    sudo apt-get install cuda
-    ```
+```
+wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64-deb
+sudo dpkg -i cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb
+sudo apt-get update
+sudo apt-get install cuda
+```
 #### Install cuDNN 5.1
 - Download CUDNN from https://developer.nvidia.com/rdp/cudnn-download#a-collapseTwo (Make an Account)
 ```
