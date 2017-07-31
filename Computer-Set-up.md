@@ -28,23 +28,39 @@ The purpose of this document is to establish a standard set of procedures for se
 
 - Update Ubuntu
 
+#### Setup SSH Server
+- Install OpenSSH Server and Curl
+    ```
+    sudo apt-get install openssh-server curl
+    ```
+- Get secure sshd_config from @sauhaardac 's GitHub Gists
+    ```
+    sudo curl https://gist.githubusercontent.com/sauhaardac/017f6b26b3826299109f8be42aa1602e/raw/7b895873720af196535a4f56720aefdd5b7f25e1/sshd_config > /etc/ssh/sshd_config
+    ```
 - Start ssh server
+    ```
+    sudo service ssh restart
+    ```
 
-Establish IP Address for computer:
-- FIXME: how to?
+#### Establish IP Address for computer:
+- Ask network adminstrator for static IP
+- Set IP Address following [this guide](http://www.configserverfirewall.com/ubuntu-linux/ubuntu-set-static-ip-address/)
 
-Securing Computer from Attacks
-- FIXME??
+#### Securing Computer from Attacks
+- Install UFW
+    ```
+    sudo apt-get install ufw
+    ufw disable
+    ufw default deny
+    ufw allow ssh # for ssh, open ports for other services as well
+    ufw allow http
+    ufw allow https
+    ufw enable
+    ```
+- Set Strict Password Policy following [this guide](https://help.ubuntu.com/16.04/serverguide/user-management.html)
 
-How to deal with SSH keys?
-
-* For Users *
-
-- In your bash_profile/zshrc, declare environment variables for CUDA/cuDNN/python.
-
-- Users will be expected to install their own python/tensorflow/pytorch/etc.  Recommendation:
-Install the anaconda python 3.x distribution 
-https://www.continuum.io/downloads#linux
-
-
-Network Setup
+#### Setup Public Key for Each User
+```
+wget user_public_key  # download public key of user (need to get from actual user)
+sudo cat user_public_key >> /home/user/.ssh/authorized_keys
+```
