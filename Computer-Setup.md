@@ -7,6 +7,14 @@ The purpose of this document is to establish a standard set of procedures for se
     
     http://releases.ubuntu.com/16.04/ubuntu-16.04.2-desktop-amd64.iso
 
+#### Update Ubuntu
+
+```
+sudo apt-get update        # Fetches the list of available updates
+sudo apt-get upgrade       # Strictly upgrades the current packages
+sudo apt-get dist-upgrade  # Installs updates (new ones)
+```
+
 #### Install CUDA 8.0
 ```
 wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64-deb
