@@ -96,3 +96,10 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
 wget user_public_key  # download public key of user (need to get from actual user)
 sudo cat user_public_key >> /home/user/.ssh/authorized_keys
 ```
+
+
+#### Other useful programs
+
+```
+sudo apt install vim
+```
