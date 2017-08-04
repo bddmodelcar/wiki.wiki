@@ -3,6 +3,18 @@ The purpose of this document is to establish a standard set of procedures for se
 **FOR ADMINS ONLY**
 
 ## Setup
+
+#### Find the Mac Address and Register it with Berkeley
+
+```
+ifconfig -a
+```
+To get the mac address (of the form XX:XX:XX:XX where XX are in hex). Then register this mac address at:
+
+```
+https://netreg.berkeley.edu/
+```
+
 #### Install most up to date version of Ubuntu 16.04 for amd64:
     
     http://releases.ubuntu.com/16.04/ubuntu-16.04.2-desktop-amd64.iso
