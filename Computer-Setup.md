@@ -97,6 +97,19 @@ wget user_public_key  # download public key of user (need to get from actual use
 sudo cat user_public_key >> /home/user/.ssh/authorized_keys
 ```
 
+Send new users this link to read about how to make a key:
+
+```
+https://help.ubuntu.com/community/SSH/OpenSSH/Keys
+```
+
+
+
+Also give the new user a temporary password and have them change it by logging in through ssh and typing
+
+```
+passwd
+```
 
 #### Other useful programs
 
