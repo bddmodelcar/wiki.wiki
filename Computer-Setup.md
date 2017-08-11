@@ -2,7 +2,7 @@ The purpose of this document is to establish a standard set of procedures for se
 
 **FOR ADMINS ONLY**
 
-## Setup
+## Network Setup
 
 #### Find the Mac Address and Register it with Berkeley
 
@@ -26,7 +26,7 @@ sudo apt-get update        # Fetches the list of available updates
 sudo apt-get upgrade       # Strictly upgrades the current packages
 sudo apt-get dist-upgrade  # Installs updates (new ones)
 ```
-
+## Software and Drivers
 #### Install CUDA 8.0
 ```
 wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64-deb
@@ -58,6 +58,8 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
     ```
     sudo docker pull tpankaj/bdd-pytorch  # will take awhile
     ```
+
+## Misc. Setup
 #### Setup SSH Server
 - Install OpenSSH Server and Curl
     ```
