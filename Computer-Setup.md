@@ -15,17 +15,6 @@ To get the mac address (of the form XX:XX:XX:XX where XX are in hex). Then regis
 https://netreg.berkeley.edu/
 ```
 
-#### Install most up to date version of Ubuntu 16.04 for amd64:
-    
-    http://releases.ubuntu.com/16.04/ubuntu-16.04.2-desktop-amd64.iso
-
-#### Update Ubuntu
-
-```
-sudo apt-get update        # Fetches the list of available updates
-sudo apt-get upgrade       # Strictly upgrades the current packages
-sudo apt-get dist-upgrade  # Installs updates (new ones)
-```
 ## Software and Drivers
 #### Install CUDA 8.0
 ```
@@ -60,6 +49,13 @@ sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
     ```
 
 ## Misc. Setup
+#### Update Ubuntu
+```
+sudo apt-get update        # Fetches the list of available updates
+sudo apt-get upgrade       # Strictly upgrades the current packages
+sudo apt-get dist-upgrade  # Installs updates (new ones)
+```
+
 #### Setup SSH Server
 - Install OpenSSH Server and Curl
     ```
