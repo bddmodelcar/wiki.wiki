@@ -2,15 +2,17 @@ How to monitor all computers at once:
 
 # Run once per client machine
 
-Install distributed shell
-####### Linux
+### Install distributed shell
+#### Linux
 ```bash
 sudo apt-get --assume-yes install dsh
 ```
-####### Mac OSX
+#### Mac OSX
 http://macappstore.org/dsh/
 
-Now create a `~/.ssh/config` file and add all of the machines to it. Here is an example:
+
+### Setup Config Files
+#### Now create a `~/.ssh/config` file and add all of the machines to it. Here is an example:
 ```
 Host bdd3.tspankaj.com 
     User sauhaarda
@@ -26,7 +28,7 @@ Host bdd4.dyn.berkeley.edu
     Port 1022
 ```
 
-Create a `~/.dsh/machines.list` file. In this file put in all of the host names from your ssh config. Here is an example:
+#### Create a `~/.dsh/machines.list` file. In this file put in all of the host names from your ssh config. Here is an example:
 ```
 bdd3.tspankaj.com
 bdd6.tspankaj.com
@@ -34,7 +36,7 @@ bdd4.dyn.berkeley.edu
 bdd5.dyn.berkeley.edu
 ```
 
-Finally add an alias to allow for even easier access for monitoring computers:
+#### Finally add an alias to allow for even easier access for monitoring computers:
 ```bash
 echo "alias monitorall='dsh -Mac -- remote-log'" >> ~/.bashrc
 ```
