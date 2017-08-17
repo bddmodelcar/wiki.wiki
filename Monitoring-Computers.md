@@ -1,6 +1,6 @@
 # How to monitor all computers at once
 
-# Run once per client machine
+## Run once per client machine
 
 ### Install distributed shell
 #### Linux
