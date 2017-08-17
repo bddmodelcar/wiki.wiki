@@ -1,9 +1,14 @@
 How to monitor all computers at once:
 
 # Run once per client machine
+
+Install distributed shell
+####### Linux
 ```bash
 sudo apt-get --assume-yes install dsh
 ```
+####### Mac OSX
+http://macappstore.org/dsh/
 
 Now create a `~/.ssh/config` file and add all of the machines to it. Here is an example:
 ```
