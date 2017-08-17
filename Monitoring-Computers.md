@@ -1,4 +1,4 @@
-How to monitor all computers at once:
+#How to monitor all computers at once
 
 # Run once per client machine
 
@@ -39,6 +39,8 @@ bdd5.dyn.berkeley.edu
 #### Finally add an alias to allow for even easier access for monitoring computers:
 ```bash
 echo "alias monitorall='dsh -Mac -- remote-log'" >> ~/.bashrc
+
+## Finished!
 ```
 Now you'll be able to run `monitorall` anytime you want to see the status of each computer. The output will look something like this:
 ```
