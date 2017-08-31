@@ -20,7 +20,7 @@ Host bdd3.tspankaj.com
 Host bdd6.tspankaj.com 
     User sauhaarda
     Port 1022
-Host bdd5.dyn.berkeley.edu
+Host bdd5.neuro.berkeley.edu
     User sauhaarda
     Port 1022
 Host bdd4.dyn.berkeley.edu
@@ -33,7 +33,7 @@ Host bdd4.dyn.berkeley.edu
 bdd3.tspankaj.com
 bdd6.tspankaj.com
 bdd4.dyn.berkeley.edu
-bdd5.dyn.berkeley.edu
+bdd5.neuro.berkeley.edu
 ```
 
 #### Finally add an alias to allow for even easier access for monitoring computers:
