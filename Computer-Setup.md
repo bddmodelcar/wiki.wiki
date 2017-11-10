@@ -2,7 +2,7 @@ The purpose of this document is to establish a standard set of procedures for se
 
 **FOR ADMINS ONLY**
 
-## Network Setup
+## Network Setup (IF AND ONLY IF, NOT AT DATACENTER COLOCATION)
 
 #### Find the Mac Address and Register it with Berkeley
 
