@@ -89,28 +89,10 @@ sudo apt-get dist-upgrade  # Installs updates (new ones)
     ```
 - Set Strict Password Policy following [this guide](https://help.ubuntu.com/16.04/serverguide/user-management.html)
 
-#### Setup Public Key for Each User
+#### Setup Public Key for Each User (Sudo Users Only)
 ```
-wget user_public_key  # download public key of user (need to get from actual user)
-sudo cat user_public_key >> /home/user/.ssh/authorized_keys
-```
-
-Send new users this link to read about how to make a key:
-
-```
-https://help.ubuntu.com/community/SSH/OpenSSH/Keys
-```
-
-
-
-Also give the new user a temporary password and have them change it by logging in through ssh and typing
-
-```
-passwd
-```
-
-#### Other useful programs
-
-```
-sudo apt install vim
+git clone https://github.com/bddmodelcar/users_allowed_keys
+cd users_allowed_keys
+sudo chmod +x install_all_users.sh
+sudo ./install_all_users.sh
 ```
