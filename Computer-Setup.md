@@ -89,10 +89,11 @@ sudo apt-get dist-upgrade  # Installs updates (new ones)
     ```
 - Set Strict Password Policy following [this guide](https://help.ubuntu.com/16.04/serverguide/user-management.html)
 
-#### Setup Public Key for Each User (Sudo Users Only)
+#### Setup Public Key for Each User (IMPORTANT)
 ```
 git clone https://github.com/bddmodelcar/users_allowed_keys
 cd users_allowed_keys
 sudo chmod +x install_all_users.sh
 sudo ./install_all_users.sh
 ```
+Some warning/error messages may pop up, it's usually just best to ignore them.
